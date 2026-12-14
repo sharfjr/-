@@ -1,0 +1,332 @@
+PROTOCOL EXPLORER
+Explorer
+Learning
+RU
+Sign in
+СЕЙЧАС ИЗУЧАЕТЕ
+HTTP · ОБЩЕНИЕ В ВЕБЕ
+ШАГ 3/5 · TCP-СОЕДИНЕНИЕ
+УРОВЕНЬ OSI
+ПРИКЛАДНОЙ
+1
+2
+3
+4
+5
+6
+7
+EXAM
+ИНТЕРНЕТ-ПРОТОКОЛЫ
+ВСЕ
+33
+ОСНОВЫ
+8
+ПРИЛОЖЕНИЯ
+16
+БЕЗОПАСНОСТЬ
+9
+HTTP
+Hypertext Transfer Protocol
+1
+ЗАПРОС КЛИЕНТА
+Браузер готовит запрос
+2
+РАЗРЕШЕНИЕ DNS
+Находит IP-адрес сервера
+3
+TCP-СОЕДИНЕНИЕ
+Устанавливает надёжную связь
+Pro · остальные шаги, полную таблицу пакетов и побайтовый инспектор
+Разблокировать →
+HTTPS
+Защищённый HTTP
+WebSocket
+Двусторонние веб-сообщения
+PRO
+WebRTC
+Видеозвонки в браузере
+PRO
+QUIC
+HTTP/3 поверх UDP
+PRO
+TCP
+Transmission Control Protocol
+PRO
+UDP
+User Datagram Protocol
+PRO
+IP
+Internet Protocol
+PRO
+BGP
+Маршрутизация между сетями
+PRO
+IPv6
+Адреса и поиск соседей
+PRO
+DNS
+Domain Name System
+PRO
+DNS over HTTPS
+Приватные DNS-запросы
+PRO
+DNSSEC
+Подписанные ответы DNS
+PRO
+DHCP
+Динамическая настройка узлов
+PRO
+ICMP
+Управляющие сообщения интернета
+PRO
+NTP
+Network Time Protocol
+PRO
+Wi-Fi
+Подключение к сети (WPA2)
+PRO
+WPA3
+Wi-Fi Protected Access 3
+PRO
+RADIUS
+Корпоративный Wi-Fi с 802.1X
+PRO
+Captive Portal
+Вход в Wi-Fi в отелях и кафе
+PRO
+SMTP
+Simple Mail Transfer Protocol
+PRO
+POP3
+Post Office Protocol v3
+PRO
+IMAP
+Доступ к почте в интернете
+PRO
+FTP
+File Transfer Protocol
+PRO
+SMB
+Общий доступ к файлам Windows
+PRO
+SSH
+Secure Shell
+PRO
+TLS/SSL
+Transport Layer Security
+PRO
+HTTP Proxy
+Прямой прокси и CONNECT
+PRO
+SOCKS5
+Прокси Socket Secure
+PRO
+Reverse Proxy
+Разгрузка TLS
+PRO
+WireGuard
+Современный VPN
+PRO
+IPsec
+IKEv2 и ESP
+PRO
+Modbus
+Промышленное управление (OT)
+PRO
+Интернет
+Клиент
+192.168.1.10
+www.example.com
+Маршрутизатор
+192.168.1.1
+DNS-резолвер
+8.8.8.8
+Веб-сервер
+203.0.113.10
+Корневой сервер
+198.41.0.4
+Сервер TLD .com
+192.5.6.30
+Авторитетный сервер
+198.51.100.53
+Почтовый сервер
+198.51.100.25
+Прокси
+192.0.2.80
+Сервер приложения
+10.0.0.20
+Файловый сервер
+192.168.1.20
+Маршрутизатор провайдера
+AS 64500
+Транзитный маршрутизатор
+AS 64510
+Маршрутизатор хостинга
+AS 64511
+Маршрутизатор собеседника
+198.51.100.200
+Ноутбук собеседника
+192.168.0.23
+СЕТЬ
+ПОСЛЕДОВАТЕЛЬНОСТЬ
+ПОДРОБНОСТИ ШАГА
+ОБЗОР
+ШАГ 3 ИЗ 5
+TCP-СОЕДИНЕНИЕ
+
+Устанавливает надёжную связь
+
+HTTP работает поверх TCP. Прежде чем пойдут данные страницы, ноутбук и сервер открывают соединение с портом 80 тройным рукопожатием: SYN, SYN-ACK, ACK.
+
+SYN
+КЛИЕНТ → ВЕБ-СЕРВЕР
+seq=0
+ПАКЕТ 3 ИЗ 7 · TCP · 66 B
+ПОРТ СЕРВЕРА
+80
+ПОРТ КЛИЕНТА
+52344 (временный)
+РУКОПОЖАТИЕ
+SYN → SYN-ACK → ACK
+ПОТОК ПАКЕТОВ
+DNS
+TCP
+Запрос
+Ответ
+1×
+ПАУЗА
+ШАГ
+№	ВРЕМЯ	ИСТОЧНИК	НАЗНАЧЕНИЕ	ПРОТОКОЛ	ИНФО	РАЗМЕР
+1	0.000s	192.168.1.10	8.8.8.8	DNS	Standard query A www.example.com	75 B
+2	0.012s	8.8.8.8	192.168.1.10	DNS	Standard query response A 203.0.113.10	91 B
+3	0.024s	192.168.1.10	203.0.113.10	TCP	52344 → 80 [SYN] Seq=0	66 B
+INTERACTIVE NETWORKING LAB
+Protocol Explorer: Visual Packet & Header Lab
+
+Trace how real internet traffic moves across nodes, hop by hop, and inspect every protocol header field without sifting through raw hex dumps.
+
+Published by our engineering team · Updated November 20, 2026
+
+Built for visual understanding
+
+Protocol Explorer turns abstract RFC specifications into live animated exchanges. Select any protocol, hit play, and watch frames travel between client, router, DNS resolver, and server while the packet table updates in lockstep.
+
+Selecting any row in the capture list opens a layered byte breakdown — Ethernet, IPv4/IPv6, TCP/UDP, and TLS — so you can see exactly which bits carry ports, sequence numbers, flags, and payloads.
+
+33 standards, zero setup
+
+The catalog spans transport, application, security, and network-plumbing protocols. HTTP and HTTPS are completely free from start to finish, including full overviews and interactive steps.
+
+Unlocking all 33 protocols, full sequence steps, the complete byte inspector, and the interactive Exam workspace requires a single one-time $4.99 pass — no recurring subscription.
+
+Free access vs. Pro pass
+Comparing Free access and Pro pass
+TIER	INCLUDED FEATURES	PRICING & ACCOUNT
+Free	Full overviews for all 33 protocols plus complete interactive lessons for HTTP and HTTPS (first three steps).	$0 forever. No sign-in required to explore.
+Pro Pass	All 33 full protocol animations, every exchange step, complete byte-level header decoding, and the Exam workspace.	$4.99 one-time payment. Sign in with Google or email to sync across devices.
+
+Compare all tracks on the pricing page or read the packet reading guide to learn how headers stack.
+
+Core visualizer capabilities
+Step-by-step playback
+
+Control playback speed (0.5× to 2×), pause on any handshake, or step forward one frame at a time to study timing and state changes.
+
+Layered byte decoder
+
+Inspect how link, network, transport, and application headers wrap each message, with clear labels for encrypted or ephemeral fields.
+
+Topology & sequence modes
+
+Toggle between spatial network diagrams for routing intuition and vertical sequence timelines for system-design and interview prep.
+
+Exam & progress sync
+
+Test your mental model in the built-in Protocol Explorer Exam by wiring topologies and building packet sequences from scratch.
+
+Quick links to popular protocols
+
+TCP handshake
+UDP datagrams
+HTTP requests
+HTTPS & TLS
+DNS lookup
+QUIC & HTTP/3
+
+33-protocol specification directory
+
+Each lesson in Protocol Explorer models a clean, deterministic teaching scenario derived from the authoritative IETF, IEEE, or vendor specification linked below.
+
+Reference directory: 33 protocols and primary specifications
+PROTOCOL	LESSON FOCUS	SPECIFICATION
+HTTP	Request methods, status codes, headers, and stateless web exchanges.	RFC 9110; RFC 9112
+HTTPS	Encrypted web traffic layered over a TLS 1.3 handshake.	RFC 9110; RFC 8446
+WebSocket	HTTP upgrade into a persistent, full-duplex frame channel.	RFC 6455
+WebRTC	Peer-to-peer media and data channels using ICE, STUN, and DTLS.	RFC 8825; RFC 8831
+QUIC	Zero-RTT multiplexed streams with built-in TLS over UDP.	RFC 9000; RFC 9114
+TCP	Three-way handshake, sequence/ACK tracking, and clean teardown.	RFC 9293
+UDP	Connectionless datagram delivery with minimal 8-byte headers.	RFC 768
+IP	IPv4 packet addressing, TTL decrements, and hop-by-hop routing.	RFC 791
+BGP	Autonomous system path announcements and internet-scale routing.	RFC 4271
+IPv6	128-bit addressing, simplified headers, and Neighbor Discovery.	RFC 8200; RFC 4861
+DNS	Recursive and iterative domain resolution with A/AAAA records.	RFC 1034; RFC 1035
+DNS over HTTPS	Private DNS lookups encapsulated inside encrypted HTTPS requests.	RFC 8484
+DNSSEC	Cryptographic signatures verifying authentic DNS records.	RFC 4033
+DHCP	DORA lease negotiation assigning IP, gateway, and DNS settings.	RFC 2131
+ICMP	Echo requests, unreachable errors, and path diagnostics.	RFC 792
+NTP	Four-timestamp round-trip math for clock synchronization.	RFC 5905
+Wi-Fi	Beacon discovery, probe frames, and 802.11 association.	IEEE 802.11
+WPA3	SAE key exchange and protected wireless frame encryption.	Wi-Fi Alliance
+RADIUS	Centralized AAA authentication between access points and servers.	RFC 2865
+Captive Portal	HTTP redirects and RFC 8908 API gating for guest networks.	RFC 8908; RFC 8910
+SMTP	Server-to-server mail submission and relay commands.	RFC 5321
+POP3	Mailbox download and deletion over a simple command session.	RFC 1939
+IMAP	Stateful folder sync, message flags, and partial body fetches.	RFC 9051
+FTP	Dual-channel file transfers separating commands from data.	RFC 959
+SMB	Authenticated LAN file sharing, locking, and directory access.	Microsoft MS-SMB2
+SSH	Key-verified encrypted shell sessions and port forwarding.	RFC 4251
+TLS/SSL	Cipher negotiation, certificate verification, and session keys.	RFC 8446
+HTTP Proxy	Explicit forward proxying and CONNECT tunneling for HTTPS.	RFC 9110
+SOCKS5	Transport-agnostic TCP and UDP relay negotiation.	RFC 1928
+Reverse Proxy	Edge TLS termination, header forwarding, and upstream pooling.	RFC 9110
+WireGuard	Modern Noise-based VPN tunnels with stateless key rotation.	WireGuard protocol
+IPsec	IKEv2 key exchange and ESP packet encapsulation at Layer 3.	RFC 4301
+Modbus	PLC register reads and coil writes over serial or TCP/IP.	Modbus Organization
+Explore Protocol Explorer by category
+
+Jump straight into a protocol family to compare packet structures and delivery trade-offs:
+
+Network layer — IP, IPv6, BGP, DNS, DHCP, and ICMP.
+Transport layer — TCP, UDP, and QUIC delivery mechanics.
+Security & access — TLS, WireGuard, IPsec, WPA3, and RADIUS.
+Application layer — HTTP, WebSocket, email, and proxy protocols.
+Protocol guides — deep-dive articles and protocol comparisons.
+How Protocol Explorer & Exam work together
+1. Visualize the packet flow
+
+Start in network view to see which hosts participate — client, resolver, router, gateway, or origin server — then switch to sequence view to trace exact message ordering. Every hop updates the synchronized packet list with timestamps, ports, flags, and payload summaries so you never lose track of state transitions.
+
+2. Verify with the Exam workspace
+
+Once you understand a handshake, open the built-in Exam tab from the top toolbar. You wire the network topology from scratch and place each protocol message in the right direction and order, getting instant feedback on missing hops, wrong directions, or misordered frames.
+
+Who uses Protocol Explorer
+
+Computer science students seeing TCP/IP for the first time, backend and SRE engineers preparing for system design interviews, frontend developers debugging TLS or CORS handshakes, and instructors looking for live classroom diagrams. Instead of parsing noisy live captures, use Protocol Explorer to build a clean mental model of every header and exchange, then apply that model directly to real network traces and RFC specifications.
+
+Protocol Explorer FAQ
+How does Protocol Explorer work?
+Every lesson animates a scripted packet exchange between network participants and pairs each step with a synchronized capture table and interactive byte-level header decoder.
+What is included for free?
+All 33 protocol overviews plus the HTTP and HTTPS lessons are free with no sign-in. A single $4.99 Protocol Explorer Pro pass unlocks all 33 full lessons, every step, the full byte inspector, and the Exam workspace.
+Does Protocol Explorer sniff my real network?
+No. Everything runs locally in your browser using deterministic teaching simulations built from RFC specifications. No live traffic is captured or transmitted.
+Do I need an account to try it?
+No account is required for the free lessons or overviews. Signing in with Google or a one-time email code is only needed to purchase Pro or restore your licence on another browser.
+Protocol Explorer — Interactive Network Protocol Visualizer.
+Protocol Explorer Pro — $4.99
+Packet reading guide
+About
+Terms
+Privacy
+Contact

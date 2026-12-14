@@ -1,0 +1,43 @@
+PROTOCOL EXPLORER
+Guides
+Pricing
+Home / Security and access protocols / Wi-Fi
+Why does Wi-Fi say connected but nothing loads?
+
+The Wi-Fi icon answers a narrow question: can your device communicate with an access point? It does not tell you whether the rest of the journey to a website is working. A layered diagnosis helps you avoid changing settings that were fine in the first place.
+
+Updated November 29, 2026 · Protocol Explorer
+
+Start by narrowing the problem
+
+Try another device on the same network and, if possible, try the affected device on another network. If every device fails only on this network, investigate the router, upstream connection, or provider. If just one device fails, its saved network settings or software are more promising places to look. This comparison is a clue, not proof: devices can use different DNS services and access policies.
+
+Can the device join the radio network?
+
+When a network name never appears, check that wireless is enabled, move closer, and verify that the access point is broadcasting a compatible band and security mode. A name appearing does not guarantee compatibility: hardware, channel availability, and administrator settings can still prevent a connection.
+
+If the device repeatedly asks for credentials or disconnects while joining, check the saved password and security configuration before changing DNS. Enterprise networks may use a user or device identity through 802.1X, so a certificate or account policy can also be involved. Your administrator can compare the access point’s logs with the time of the failed attempt.
+
+Does the device have usable network settings?
+
+After joining, inspect the address, subnet, default gateway and DNS servers shown by the operating system. On many IPv4 networks, DHCP supplies these settings. An address alone does not prove the gateway is reachable, and an IPv6 address can be configured separately. Compare with a working device on the same network rather than assuming every network should use the same values.
+
+If the gateway is missing or the device has a self-assigned IPv4 address where DHCP is expected, renew the lease or investigate the DHCP service. Record the current settings first. Avoid assigning a random static address, which can collide with another device.
+
+Separate name resolution from reachability
+
+When the gateway is configured, test a destination you control or a diagnostic service recommended by the network operator. A successful IP-level test alongside a failed lookup suggests a naming problem. Conversely, a name can resolve correctly while a firewall, route, remote server, or application still prevents the connection. Some servers also block diagnostic probes, so a failed ping alone is not a complete verdict.
+
+Consider guest networks and sign-in pages
+
+Hotels and public hotspots may allow the radio connection but limit wider access until a guest accepts terms or signs in. Open the network’s sign-in prompt or follow the venue’s instructions. Do not enter credentials into an unexpected page; confirm the network name with the operator. A VPN or custom resolver can change how these networks behave, so temporarily compare with the operator’s recommended configuration if appropriate.
+
+What the model shows
+
+Protocol Explorer illustrates a simplified exchange; it does not scan your surroundings or diagnose your actual connection. For the underlying wireless standards, see IEEE 802.11. Continue with DHCP, WPA3, or the guest network guide.
+
+Explorer
+·
+About
+·
+Privacy

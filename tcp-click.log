@@ -1,0 +1,28 @@
+### Error
+TimeoutError: Timeout 5000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: /TCP Transmission Control Protocol/ })
+    - locator resolved to <button type="button" data-pe-locked="TCP" aria-expanded="false" class="proto-row pe-locked">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="pe-unified-paywall" class="pe-paywall-overlay">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="pe-unified-paywall" class="pe-paywall-overlay">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    9 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="pe-unified-paywall" class="pe-paywall-overlay">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+

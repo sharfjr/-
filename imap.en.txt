@@ -1,0 +1,52 @@
+PROTOCOL EXPLORER
+Guides
+Pricing
+Home / Application protocols / IMAP
+IMAP Protocol: Mailbox Sync and Message State
+
+IMAP lets a mail client access and synchronize message state held by a server. Commands, tagged responses and mailbox selection make the exchange stateful.
+
+Updated November 10, 2026 · Editorial approach and simulation limits
+
+Tagged commands make IMAP exchanges traceable
+
+An IMAP client sends commands with tags, and the server uses the tag in its response to show which command completed. Untagged responses can report mailbox data or message results, while a tagged completion tells the client whether the command succeeded.
+
+After establishing a connection and choosing a mailbox, the client can search, fetch message data, update flags or inspect mailbox status. The tag, command, response and selected mailbox provide context; a line containing message bytes alone does not explain whether the client intended a download or a state change.
+
+Mailbox synchronization is different from downloading once
+
+IMAP keeps messages and flags on the server so multiple clients can synchronize mailbox state. A client may fetch headers first, request selected bodies later, and use persistent identifiers or synchronization extensions to limit repeated work.
+
+Deleting a message, marking it read and expunging it are separate state operations. Follow the command sequence and server response rather than assuming a message disappears as soon as a client displays a delete action.
+
+IMAP and POP3 solve different client workflows
+
+POP3 is designed around retrieving messages from a mailbox, while IMAP exposes mailbox state and synchronization operations. A user can access the same account through either protocol, but the client’s behavior and the server-side state model differ.
+
+Mail clients can protect IMAP with TLS from connection setup or through an upgrade mechanism. Without TLS decryption, a network capture can show endpoints and timing but not mailbox commands or message content. Avoid sharing real email bodies or credentials in diagnostics.
+
+Explore IMAP interactively
+
+Follow the matching exchange packet by packet. The animation is a scripted teaching model with illustrative timing, not a capture of your network.
+
+Open the IMAP animation · Compare Free and Pro
+
+Specification and source
+
+For exact protocol requirements, consult the primary document: RFC 9051: Internet Message Access Protocol (IMAP) — Version 4rev2. This page summarizes selected behavior and is not a substitute for the specification.
+
+Related protocol lessons
+POP3
+SMTP
+TLS
+TCP
+FTP
+
+Browse all application protocols · Read a request-response exchange one step at a time
+
+Explorer
+·
+About
+·
+Privacy

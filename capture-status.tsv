@@ -1,0 +1,37 @@
+application	OK	3963	Application Protocols: HTTP, DNS, Email and Proxies
+bgp	OK	2988	BGP Routing: How Autonomous Systems Exchange Routes
+captive-portal	OK	9273	Captive Portal: Detection, API and Wi-Fi Login
+dhcp	OK	2999	DHCP: Discover, Offer, Request and Acknowledge
+dns-over-https	OK	3360	Reading a DNS over HTTPS request: a troubleshooting walkthrough
+dns	OK	2957	DNS Resolution: Recursive Queries and Records
+dnssec	OK	8692	DNSSEC: DNS Signatures, DS and Validation
+ftp	OK	2894	FTP Protocol: Control and Data Connections
+http-proxy	OK	2762	HTTP Proxy: Forward Requests and CONNECT Tunnels
+http	OK	2790	HTTP Protocol: Requests, Responses and Status Codes
+https	OK	2799	HTTPS: How TLS Protects HTTP
+icmp	OK	2627	ICMP: Echo, Errors and Network Diagnostics
+imap	OK	2705	IMAP Protocol: Mailbox Sync and Message State
+ip	OK	2719	IP Protocol: Addresses, Forwarding and TTL
+ipsec	OK	8322	IPsec Explained: ESP, Tunnel Mode and IKEv2
+ipv6	OK	2722	IPv6: Addressing, Neighbor Discovery and Packets
+modbus	OK	8738	Modbus Protocol: Function Codes and TCP Frames
+network	OK	3509	Network Protocols: IP, DNS, DHCP and Routing
+ntp	OK	2776	NTP: Clock Synchronization and Packet Timestamps
+pop3	OK	2726	POP3 Protocol: Retrieve Mail and Session States
+quic	OK	3262	QUIC Protocol: Streams, TLS and Connection Migration
+radius	OK	8906	RADIUS Protocol: Access Requests and Responses
+reverse-proxy	OK	2768	Reverse Proxy: Routing Requests to Upstream Servers
+security	OK	4025	Security and Access Protocols: TLS, IPsec and Wi-Fi
+smb	OK	2641	SMB Protocol: Sessions, Shares and File Operations
+smtp	OK	2656	SMTP Protocol: Mail Transfer and Delivery
+socks5	OK	2609	SOCKS5: Proxy Negotiation and Traffic Relaying
+ssh	OK	2629	SSH Protocol: Key Exchange, Login and Channels
+tcp	OK	7809	TCP Handshake: SYN, SYN-ACK and ACK Explained
+tls	OK	2829	TLS 1.3: Handshake, Certificates and Encryption
+transport	OK	3306	Transport Protocols: TCP, UDP and QUIC
+udp	OK	2551	UDP Protocol: Datagrams, Ports and Delivery Limits
+webrtc	OK	2576	WebRTC: ICE, STUN and Peer Connections
+websocket	OK	2584	WebSocket Protocol: HTTP Upgrade and Frames
+wi-fi	OK	3519	Why does Wi-Fi say connected but nothing loads?
+wireguard	OK	8967	WireGuard: Peer Keys, UDP and IP Routing
+wpa3	OK	2663	WPA3: SAE, Enterprise Wi-Fi and Protected Frames

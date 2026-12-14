@@ -1,0 +1,52 @@
+PROTOCOL EXPLORER
+Guides
+Pricing
+Home / Security and access protocols / WPA3
+WPA3: SAE, Enterprise Wi-Fi and Protected Frames
+
+WPA3 is a Wi-Fi Alliance security certification program for wireless networks. Its personal and enterprise modes use different authentication models and protect the wireless link.
+
+Updated November 10, 2026 · Editorial approach and simulation limits
+
+WPA3-Personal uses SAE for password-based access
+
+WPA3-Personal uses Simultaneous Authentication of Equals (SAE) in place of the older pre-shared-key handshake model. The access point and station use the configured passphrase to establish session keys without sending the passphrase itself over the air.
+
+A correct SAE exchange establishes link security for the station. It does not assign an IP address, validate an application server certificate or guarantee Internet access. Continue the trace through DHCP, DNS and any access-control policy.
+
+Enterprise Wi-Fi and RADIUS roles
+
+WPA3-Enterprise is designed for managed networks with an authentication service. An 802.1X/EAP exchange can involve a supplicant on the device, an authenticator in the access point or controller, and a RADIUS server that evaluates the authentication messages.
+
+The user-facing network name and the RADIUS server identity are different trust decisions. Clients should validate the configured authentication server according to organizational policy; otherwise a lookalike network can prompt the user to disclose credentials.
+
+Protected management and the rest of the network path
+
+WPA3 deployments include protections for wireless management frames according to the certification requirements and negotiated mode. Exact capabilities depend on the access point, station and configuration; inspect device documentation rather than inferring them from the SSID label.
+
+WPA3 protects the wireless link. It is separate from IPsec or WireGuard tunnels, HTTPS to a server and captive portal login. Protocol Explorer presents a high-level exchange and does not test a real access point.
+
+Explore WPA3 interactively
+
+Follow the matching exchange packet by packet. The animation is a scripted teaching model with illustrative timing, not a capture of your network.
+
+Open the WPA3 animation · Compare Free and Pro
+
+Specification and source
+
+For exact protocol requirements, consult the primary document: Wi-Fi Alliance: WPA3 Security. This page summarizes selected behavior and is not a substitute for the specification.
+
+Related protocol lessons
+Wi-Fi
+RADIUS
+Captive Portal
+DHCP
+IPsec
+
+Browse all security and access protocols · Separate wireless authentication from portal access
+
+Explorer
+·
+About
+·
+Privacy

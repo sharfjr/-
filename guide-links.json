@@ -1,0 +1,70 @@
+[
+  {
+    "text": "PROTOCOL EXPLORER",
+    "href": "https://protocolexplorer.app/"
+  },
+  {
+    "text": "Guides",
+    "href": "https://protocolexplorer.app/guides/"
+  },
+  {
+    "text": "Pricing",
+    "href": "https://protocolexplorer.app/pricing"
+  },
+  {
+    "text": "Home",
+    "href": "https://protocolexplorer.app/"
+  },
+  {
+    "text": "editorial approach and simulation limits",
+    "href": "https://protocolexplorer.app/about"
+  },
+  {
+    "text": "How to read a packet",
+    "href": "https://protocolexplorer.app/guide"
+  },
+  {
+    "text": "QUIC vs TCP: Setup, Streams and HTTP/3",
+    "href": "https://protocolexplorer.app/guides/quic-vs-tcp/"
+  },
+  {
+    "text": "DNS over HTTPS vs DNSSEC",
+    "href": "https://protocolexplorer.app/guides/dns-privacy-vs-dnssec/"
+  },
+  {
+    "text": "Captive portal login flow",
+    "href": "https://protocolexplorer.app/guides/captive-portal-sign-in/"
+  },
+  {
+    "text": "Network protocols",
+    "href": "https://protocolexplorer.app/protocols/network/"
+  },
+  {
+    "text": "Transport protocols",
+    "href": "https://protocolexplorer.app/protocols/transport/"
+  },
+  {
+    "text": "Security and access protocols",
+    "href": "https://protocolexplorer.app/protocols/security/"
+  },
+  {
+    "text": "Application protocols",
+    "href": "https://protocolexplorer.app/protocols/application/"
+  },
+  {
+    "text": "Explorer",
+    "href": "https://protocolexplorer.app/"
+  },
+  {
+    "text": "About",
+    "href": "https://protocolexplorer.app/about"
+  },
+  {
+    "text": "Privacy",
+    "href": "https://protocolexplorer.app/legal/privacy"
+  },
+  {
+    "text": "Terms",
+    "href": "https://protocolexplorer.app/legal/terms"
+  }
+]

@@ -1,0 +1,41 @@
+PROTOCOL EXPLORER
+Guides
+Pricing
+Home / Guides
+Network protocol guides
+
+Use a packet trace to understand what happened at each layer. These guides pair practical questions with the published standards behind each exchange.
+
+Protocol Explorer’s diagrams are scripted learning models with illustrative addresses and timing. They do not capture visitors’ traffic; see the editorial approach and simulation limits.
+
+Choose a guide
+How to read a packet
+
+A practical method for following DNS, TCP, TLS and HTTP from a user action to the packet trace.
+
+QUIC vs TCP: Setup, Streams and HTTP/3
+
+Compare transport setup, stream ordering, loss recovery, migration and HTTP versions.
+
+DNS over HTTPS vs DNSSEC
+
+See which protections apply to the resolver connection and which validate DNS data.
+
+Captive portal login flow
+
+Follow Wi-Fi association, DHCP discovery, the CAPPORT API and network enforcement.
+
+Browse protocol lessons by topic
+Network protocols: IP, DNS, DHCP, routing and configuration.
+Transport protocols: TCP, UDP and QUIC.
+Security and access protocols: TLS, IPsec, Wi-Fi and access control.
+Application protocols: HTTP, DNS, email, file sharing and proxies.
+Explorer
+·
+About
+·
+Privacy
+·
+Terms
+·
+Contact

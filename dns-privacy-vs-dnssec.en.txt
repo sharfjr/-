@@ -1,0 +1,49 @@
+PROTOCOL EXPLORER
+Guides
+Pricing
+Home / Guides / DNS over HTTPS vs DNSSEC: Privacy and Validation
+Choosing DNS protections: four questions to ask
+
+A security setting labelled “DNS protection” can refer to several different controls. Before choosing one, decide whose view or behavior you want to change and where the check should happen.
+
+Updated November 29, 2026 · Protocol Explorer
+
+Who can observe the lookup?
+
+A device normally sends a question to a recursive resolver, which obtains or recalls the answer. On an unencrypted path, an observer with suitable access may see the question. DNS over HTTPS and DNS over TLS can protect that part of the exchange from passive inspection. The resolver still receives the name: it needs the question to provide an answer.
+
+Encryption also leaves some context visible, such as the destination of a connection, and other aspects of browsing may disclose information separately. Select a provider with policies you are comfortable trusting. Encryption is a boundary around one exchange, not a promise of anonymity.
+
+Who verifies the answer?
+
+DNSSEC addresses a different concern. For correctly signed data, a validator can use signatures and a chain of trust to check origin and integrity. An unsigned zone does not gain those guarantees merely because a resolver supports validation. DNSSEC also does not keep the requested name secret.
+
+Validation can occur at the recursive resolver or at a client capable of checking the signatures itself. If the resolver validates, the client’s confidence depends on how it communicates with and trusts that resolver. You can use validation and encrypted transport together; neither replaces the other. The IETF’s DNSSEC introduction explains the security model.
+
+Which resolver should answer?
+
+On a managed network, the local resolver may know internal names that public resolvers cannot answer. It may also enforce an organization’s filtering policy. Changing to another service can affect access even when encryption is working correctly. For a home user, compare provider retention practices, availability, family filtering options, and how easily the service can be changed later.
+
+A practical inventory should list the resolver selected by each important application, not just the operating system setting. Browsers and other software may override that setting, depending on their configuration and management policies.
+
+What should happen when a check fails?
+
+Decide in advance whether a client should retry another secure endpoint, stop, or use another configured method. Silent fallback to an unencrypted service may conflict with a privacy requirement; refusing all fallback can interrupt access during an outage. Actual choices vary by application and network policy.
+
+Keep the failure layers separate. An unavailable HTTPS endpoint is a connection or service issue. A DNSSEC validation problem concerns the authenticity of signed data and may appear to a client as a resolver failure. Resolver diagnostics are needed to establish the actual cause; a single error code rarely tells the whole story.
+
+Put the decisions together
+
+For a sensitive connection on shared Wi-Fi, you might select an encrypted connection to a trusted resolver and ask that resolver to validate signed data. For an enterprise laptop, you might instead follow a managed configuration that preserves internal name resolution and monitoring. In either case, document the provider, the validation location, and the fallback policy.
+
+For the mechanics behind the choices, read the DoH walkthrough, RFC 8484, and RFC 7858. These controls protect DNS-related boundaries; they do not replace application authentication or HTTPS.
+
+Explorer
+·
+About
+·
+Privacy
+·
+Terms
+·
+Contact

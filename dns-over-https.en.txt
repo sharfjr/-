@@ -1,0 +1,43 @@
+PROTOCOL EXPLORER
+Guides
+Pricing
+Home / Application protocols / DNS over HTTPS
+Reading a DNS over HTTPS request: a troubleshooting walkthrough
+
+A browser can ask a resolver about a domain using an ordinary-looking HTTPS connection. To troubleshoot that exchange, follow it from the configured service to the answer instead of treating every failure as a DNS problem.
+
+Updated November 29, 2026 · Protocol Explorer
+
+1. Find the service the client actually uses
+
+Start with the effective settings of the browser, operating system or application that made the request. These can differ on the same device. A company may set a resolver through policy, while a browser may have its own configuration. Record the endpoint hostname and path, but avoid publishing logs containing the domains a user looked up.
+
+The client must first obtain an address for the endpoint and establish a trusted TLS connection. If the service name cannot be resolved, the certificate is invalid, or a proxy blocks access, there may be no DNS response to inspect yet. How the endpoint address is obtained depends on the client’s bootstrap configuration.
+
+2. Identify the request format
+
+In RFC 8484, a DNS question is represented in an HTTP exchange. With the standard binary media type, a POST places the DNS wire message in the body. GET instead puts a base64url-encoded message in a dns parameter. The configured endpoint determines the URI; there is no universal path that every service must expose.
+
+The encoded GET value is not encryption. HTTPS protects it on the connection to the server, but an endpoint, intermediary that terminates TLS, or local diagnostic tool may record the URL. POST keeps the question out of the URL, although the recipient can still inspect or log its body.
+
+3. Read the outer response first
+
+Suppose the server returns HTTP 404. The requested endpoint might be wrong, or a proxy may be answering instead; this is not the same result as an NXDOMAIN DNS answer. An HTTP 415 can point to an unsupported request format. Check the URL, method and content type before examining resolver behavior.
+
+If HTTP returns 200, decode the response as a DNS message and inspect its response code. That message could still report that a name does not exist or that the resolver encountered a failure. Transport success and an answer’s meaning are separate observations.
+
+4. Compare results carefully
+
+Two resolvers can legitimately return different answers for the same name. An organization may publish an internal-only address, filter a domain, or route users to a nearby content server. Check the network, resolver and requested record type before concluding that one answer is incorrect. Use a domain under your control when comparing sensitive logs.
+
+What an encrypted connection does and does not reveal
+
+Someone passively observing a correctly protected client-to-resolver connection cannot simply read the DNS message inside TLS. The resolver itself still processes the question, and network observers may see connection metadata. HTTPS to the resolver does not automatically validate signed DNS data or make browsing anonymous.
+
+To explore the separate role of signed records, see the DNS protection decision guide and DNSSEC lesson. The interactive visualizer is a teaching simulation, not a live resolver or a packet capture.
+
+Explorer
+·
+About
+·
+Privacy
